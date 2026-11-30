@@ -5,6 +5,16 @@ WebAssembly and drawn by a single self-contained page. JavaScript does not
 compute the transform. It asks the module for the spectrum, the waterfall,
 the markers and the carrier edges, then paints them.
 
+**Live page:** https://robertboettchersf.github.io/spectrum-analyzer/
+
+## Contents
+
+- [What the Ada core reports](#what-the-ada-core-reports)
+- [Layout](#layout)
+- [Build](#build)
+- [Proof status](#proof-status)
+- [Feedback](#feedback)
+
 The demonstration signal is 10 seconds at 8 kHz: 50 Hz mains, harmonics,
 a little noise, and a 216.67 Hz ripple-control telegram (`1011001110100101`).
 The page opens on that take and streams it: Ada computes one STFT hop at
@@ -28,8 +38,6 @@ on/off timeline to the number in the carrier box. Lock marker retargets
 it to the readout. The demo keeps scrolling, and a WAV stays a one-shot.
 F9, or the Feedback button, downloads a JSON report of the take on
 screen. The readout is included when one is set.
-
-**Live page:** https://robertboettchersf.github.io/spectrum-analyzer/
 
 Repo: https://github.com/RobertBoettcherSF/spectrum-analyzer
 
